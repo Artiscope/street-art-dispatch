@@ -64,9 +64,12 @@ gives the same pages, without the smoother page changes. Do not commit
 - Site search: the search/ page reads search-index.json, which the build
   writes from the same data. The newsletter has its own page,
   newsletter/, and stays email-based until the owner chooses a service.
-- One card style everywhere (filled, no outlines). On wide screens the
-  home page section names sit in a side column, and the home page opens
-  on a pine band.
+- One card style everywhere (filled, no outlines), with curved corners
+  (owner's request, 30 November 2026, the same on all five sites): cards
+  and panels 18px, photos and small blocks 12px, and buttons, chips and
+  form fields fully rounded. Never square boxes. On wide screens the home
+  page section names sit in a side column, and the home page opens on a
+  pine band.
 - Logo: a postage stamp (dispatch) showing a brick wall (street) with one
   painted ruby mark (art). The name always ends with a ruby full stop.
   The files are in `assets/brand/` and are drawn by `tools/make_logo.py`.

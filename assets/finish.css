@@ -86,3 +86,17 @@ h1,h2,h3,.icard h4,.fact strong,.sheet ul a,.gl-t,.lg-name,.car-when,.supop h2,.
 
 /* Small add-ons follow the site's type */
 .ao-share,.ao-top,.ao-progress.pct,.ao-privacy{font-family:var(--sans);box-shadow:none}
+
+/* ===== Curved, clean finish, 30 November 2026 (late afternoon) =====
+   The owner wants the boxes kept, with curved corners instead of square ones, and the same
+   rounding on all five sites: cards and panels 18px, small blocks 12px, buttons, chips and
+   form fields fully rounded. */
+.btn{border-radius:999px;padding:0 30px}
+.icard,.ccard,.ecard,.lcard,.next,.atools,.sform,.supop{border-radius:18px}
+.lcard{border-radius:0}
+.hero figure .ph-img,.story .ph-img,.story .ph,.acard .ph,.acard .ph-img,.gl-item .ph,.gl-item .ph-img,.ph-img{border-radius:12px}
+.badge,.chip,.ftoggle{border-radius:999px}
+input:not([type="checkbox"]):not([type="radio"]),.field input,.field select,.atools select,.sform input{border-radius:999px;padding-left:20px}
+.field select,.atools select{padding-right:44px}
+textarea,.field textarea{border-radius:18px}
+.mcanvas{border-radius:18px}

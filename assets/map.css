@@ -65,3 +65,7 @@
 .smap .mgo:hover{text-decoration-color:currentColor}
 .smap .moff{margin-top:40px;max-width:62ch;color:var(--pine-2);font-size:1.0625rem}
 .smap button.tlink{background:none;border:0;padding:0;cursor:pointer}
+
+/* Curved, clean finish, 30 November 2026 (late afternoon): the panel and place cards keep their boxes, with curved corners */
+.smap .mpanel{border-radius:18px}
+.smap .mcard{border-radius:12px}
