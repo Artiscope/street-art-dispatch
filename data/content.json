@@ -2479,7 +2479,7 @@
     "OSGEMEOS": "An OSGEMEOS mural",
     "Vhils": "A carved wall portrait by Vhils",
     "KAWS": "A KAWS COMPANION sculpture",
-    "Eko Nugroho": "An Eko Nugroho embroidery",
+    "Eko Nugroho": "Eko Nugroho in front of wall drawings",
     "Faith XLVII": "A Faith XLVII mural",
     "Mohamed L’Ghacham": "A Mohamed L’Ghacham mural",
     "Keith Haring": "Keith Haring at work",
@@ -2679,6 +2679,13 @@
       "credit": "Photo: Skunk, CC BY-SA 4.0, via Wikimedia Commons.",
       "credit_href": "https://commons.wikimedia.org/wiki/File:Mural_The_Table_is_set_by_Mohamed_l%E2%80%99Ghacham,_2025-01-23.jpg",
       "focus": "50% 40%"
+    },
+    "Eko Nugroho": {
+      "image": "eko-nugroho.jpg",
+      "alt": "Eko Nugroho, arms folded, in glasses and a black T-shirt, standing among black and white wall drawings of masked figures, one with the words Covering History to Destroy the Future.",
+      "caption": "Eko Nugroho.",
+      "credit": "Photo supplied.",
+      "focus": "58% 35%"
     }
   }
 }
