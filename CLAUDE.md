@@ -50,8 +50,13 @@ gives the same pages, without the smoother page changes. Do not commit
 - Colours (the owner's choice, 26 November 2026): concrete grey #D9D6D0
   pages, pine green #1F3B32 bands, black #111111 type, poster red #D0301F
   for buttons and a deeper red #AD2318 for small red text.
-- Typefaces: Gloock for headings, Source Serif 4 for reading text,
-  Libre Franklin for labels and buttons.
+- Typefaces (30 November 2026): Big Shoulders Display for headlines,
+  Hanken Grotesk for reading text, labels, menus and buttons. Gloock is
+  kept only for the site name in the masthead, sticky bar, menu and
+  footer, as part of the logo. Labels are bold and in ordinary case, with
+  no red squares or spaced capitals; section names have no red full stop
+  (the logo keeps its own). No drop caps, lifting cards, tilting photos or
+  patterned backgrounds. The styles are in `assets/finish.css`.
 - An image spot without a photo is left out on the published site (27
   November 2026). Artist cards without a free photo show a plain pine tile
   with the stamp. The "Photo to come" frame now appears only in the page
