@@ -64,7 +64,12 @@ gives the same pages, without the smoother page changes. Do not commit
 - Site search: the search/ page reads search-index.json, which the build
   writes from the same data. The newsletter has its own page,
   newsletter/, and stays email-based until the owner chooses a service.
-- One card style everywhere (filled, no outlines). On wide screens the
+- An open page (owner's request, 30 November 2026, so all five sites
+  match): no square boxes or filled cards. Cards and panels sit on the
+  page, held apart by space. The main action is a rounded poster-red
+  lozenge, other actions are underlined words, filters are plain words
+  (the chosen one underlined in red), and form fields are soft rounded
+  wells. On wide screens the
   home page section names sit in a side column, and the home page opens
   on a pine band.
 - Logo: a postage stamp (dispatch) showing a brick wall (street) with one

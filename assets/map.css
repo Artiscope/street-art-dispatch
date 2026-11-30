@@ -65,3 +65,8 @@
 .smap .mgo:hover{text-decoration-color:currentColor}
 .smap .moff{margin-top:40px;max-width:62ch;color:var(--pine-2);font-size:1.0625rem}
 .smap button.tlink{background:none;border:0;padding:0;cursor:pointer}
+
+/* An open page, 30 November 2026 (afternoon): the side panel and the place list sit on the page,
+   without filled boxes, like the rest of the site. */
+.smap .mpanel{background:none;border-radius:0;padding:0 4px}
+.smap .mcard,.smap .mpanel .mcard{background:none;border-radius:0;padding:14px 0}

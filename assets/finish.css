@@ -86,3 +86,32 @@ h1,h2,h3,.icard h4,.fact strong,.sheet ul a,.gl-t,.lg-name,.car-when,.supop h2,.
 
 /* Small add-ons follow the site's type */
 .ao-share,.ao-top,.ao-progress.pct,.ao-privacy{font-family:var(--sans);box-shadow:none}
+
+/* ===== An open page, 30 November 2026 (afternoon) =====
+   The owner asked for all five sites to be uniform, with no square boxes. Cards and panels lose
+   their fill and corners and sit on the page, held apart by space. The main action is a rounded
+   poster-red lozenge; other actions stay underlined words. Filters are plain words, the chosen one
+   underlined in red. Form fields are soft rounded wells. */
+.btn{border-radius:999px;padding:0 30px}
+.icard,.ccard,.ecard,.next,.atools,.sform,.mpanel,.mcard{background:none;border:0;border-radius:0;box-shadow:none}
+.icard,.ccard,.ecard{padding:0}
+.icard:hover,.ccard:hover,.ecard:hover,.icard:focus-within,.lcard:focus-within,.ccard:focus-within{background:none;transform:none;box-shadow:none}
+.icard:hover h4,.ccard:hover h3,.ecard:hover h3{text-decoration:underline;text-decoration-color:var(--ruby);text-decoration-thickness:3px;text-underline-offset:5px}
+.cards,.cgrid,.egrid{column-gap:clamp(28px,3.4vw,48px);row-gap:clamp(40px,4.4vw,56px)}
+.next,.atools,.sform{padding:0}
+.mpanel{padding:0}
+.mcard{padding:14px 0}
+.badge{border:0;background:none;padding:0;font-weight:600;color:var(--ruby-dk)}
+
+/* Filters: words, the chosen one underlined */
+.chip{min-height:40px;padding:0 2px;margin-right:12px;border:0;border-radius:0;background:none;font-weight:500;color:var(--pine-2)}
+.chip:hover{background:none;color:var(--type)}
+.chip[aria-pressed="true"]{background:none;color:var(--type);font-weight:700;text-decoration:underline;text-decoration-color:var(--ruby);text-decoration-thickness:3px;text-underline-offset:8px}
+.ftoggle{border:0;border-radius:999px;background:rgba(17,17,17,.06)}
+
+/* Form fields: soft rounded wells, no hard outline */
+input:not([type="checkbox"]):not([type="radio"]),.field select,.atools select,.sform input{border:0;border-radius:999px;background-color:rgba(17,17,17,.06);padding-left:22px}
+.field select,.atools select{padding-right:44px}
+textarea,.field textarea{border:0;border-radius:22px;background-color:rgba(17,17,17,.06)}
+#newsletter input{border:0;background-color:rgba(217,214,208,.12)}
+.mcanvas{border-radius:18px}
