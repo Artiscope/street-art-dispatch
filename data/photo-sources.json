@@ -189,6 +189,69 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "checked": "2026-11-26"
+    },
+    {
+      "file": "gustav-klimt-1914.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Klimt.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Klimt.jpg",
+      "author": "Josef Anton Trčka, 1914",
+      "licence": "Public domain",
+      "licence_url": "",
+      "checked": "2026-12-01"
+    },
+    {
+      "file": "roy-lichtenstein-1969.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Roy_Lichtenstein%2C_painter_1969_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Roy_Lichtenstein,_painter_1969_(cropped).jpg",
+      "author": "Bernard Gotfryd, 1969 (Library of Congress)",
+      "licence": "Public domain",
+      "licence_url": "",
+      "checked": "2026-12-01"
+    },
+    {
+      "file": "rene-magritte-1961.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Ren%C3%A9_Magritte_in_1961.jpg/1920px-Ren%C3%A9_Magritte_in_1961.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ren%C3%A9_Magritte_in_1961.jpg",
+      "author": "Unknown photographer, 18 October 1961 (Musée Carnavalet, Paris Musées)",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-01"
+    },
+    {
+      "file": "claude-monet-nadar-1899.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Claude_Monet_1899_Nadar_crop.jpg/1920px-Claude_Monet_1899_Nadar_crop.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_1899_Nadar_crop.jpg",
+      "author": "Nadar, 1899",
+      "licence": "Public domain",
+      "licence_url": "",
+      "checked": "2026-12-01"
+    },
+    {
+      "file": "henri-matisse-coburn-1913.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Henri_Matisse%2C_1913%2C_photograph_by_Alvin_Langdon_Coburn.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Henri_Matisse,_1913,_photograph_by_Alvin_Langdon_Coburn.jpg",
+      "author": "Alvin Langdon Coburn, 13 May 1913 (New York Public Library)",
+      "licence": "Public domain",
+      "licence_url": "",
+      "checked": "2026-12-01"
+    },
+    {
+      "file": "marc-chagall-choumoff.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Shagal_Choumoff.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shagal_Choumoff.jpg",
+      "author": "Pierre Choumoff, 1920s",
+      "licence": "Public domain",
+      "licence_url": "",
+      "checked": "2026-12-01"
+    },
+    {
+      "file": "mark-rothko-kanaga-1949.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Consuelo_Kanaga%2C_Mark_Rothko%2C_Yorktown_Heights%2C_ca._1949.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Consuelo_Kanaga,_Mark_Rothko,_Yorktown_Heights,_ca._1949.jpg",
+      "author": "Consuelo Kanaga, about 1949 (Brooklyn Museum)",
+      "licence": "No known copyright restrictions",
+      "licence_url": "",
+      "checked": "2026-12-01"
     }
   ]
 }
